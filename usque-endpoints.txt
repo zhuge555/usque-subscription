@@ -1,3 +1,2 @@
 162.159.198.2:443@WARP官方IPv4
 [2606:4700:103::2]:443@WARP官方IPv6
-consumer-masque-proxy.cloudflareclient.com:443@WARP官方域名
